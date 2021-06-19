@@ -16,5 +16,5 @@ Float-
 Any number with a decimal is called a Float number
 
 Boolean-
-Has only 2 possible value- "True" or "False"
+Has only 2 possible value- "**T**rue" or "**F**alse"
 
