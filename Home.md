@@ -53,7 +53,7 @@ two_digit_number = input("Type a two digit number: ")
 
 * Type a two digit number: 12
 * 1
-* <class 'NoneType'> ** ** Note: If you print the output then it will be None type** **
+* <class 'NoneType'> **Note: If you print the output then it will be None type**
 * <class 'str'>
 * 2
 * <class 'NoneType'>
