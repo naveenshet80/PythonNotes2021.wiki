@@ -54,12 +54,12 @@ print("Your Total is "+ str(Total))
 **Result:**
 ***
 
-Type a two digit number: 12
-1
-<class 'NoneType'>
-<class 'str'>
-2
-<class 'NoneType'>
-<class 'str'>
-Your Total is 3
+* Type a two digit number: 12
+* 1
+* <class 'NoneType'> ** Note:If you print the output then it will be None type**
+* <class 'str'>
+* 2
+* <class 'NoneType'>
+* <class 'str'>
+* Your Total is 3
 ***
