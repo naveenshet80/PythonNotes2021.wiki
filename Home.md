@@ -38,7 +38,7 @@ two_digit_number = input("Type a two digit number: ")
 
 ####################################
 #Write your code below this line 👇
-* FN = print(two_digit_number[0]) ** Dont print the output. It will convert the output to NoneType**
+* FN = print(two_digit_number[0]) ** **Don't print the output. It will convert the output to NoneType** **
 * print(type(FN)) 
 * FN_S = two_digit_number[0]
 * print(type(FN_S))
@@ -56,7 +56,7 @@ two_digit_number = input("Type a two digit number: ")
 
 * Type a two digit number: 12
 * 1
-* <class 'NoneType'> ** Note:If you print the output then it will be None type**
+* <class 'NoneType'> **** Note:If you print the output then it will be None type****
 * <class 'str'>
 * 2
 * <class 'NoneType'>
