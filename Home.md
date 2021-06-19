@@ -24,7 +24,12 @@ Ex: num =len(input("What is your name? "))
     num_char = str(num)
     print ("You name has" +num_char+ "characters")
 
-Project 1:
+***
+
+***
+
+
+**Project 1:**
 ***
 
 # 🚨 Don't change the code below 👇
@@ -46,7 +51,7 @@ print(type(SN_S))
 Total = int(FN_S) + int(SN_S)
 print("Your Total is "+ str(Total))
 
-Result:
+**Result:**
 ***
 
 Type a two digit number: 12
@@ -57,3 +62,4 @@ Type a two digit number: 12
 <class 'NoneType'>
 <class 'str'>
 Your Total is 3
+***
