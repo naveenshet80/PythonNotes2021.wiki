@@ -38,18 +38,18 @@ two_digit_number = input("Type a two digit number: ")
 
 ####################################
 #Write your code below this line 👇
-FN = print(two_digit_number[0]) **
-print(type(FN)) **
-FN_S = two_digit_number[0]**
-print(type(FN_S))**
+* FN = print(two_digit_number[0]) ** Dont print the output. It will convert the output to NoneType**
+* print(type(FN)) 
+* FN_S = two_digit_number[0]
+* print(type(FN_S))
 
-SN = print(two_digit_number[1])**
-print(type(SN))**
-SN_S = two_digit_number[1]**
-print(type(SN_S))**
+* SN = print(two_digit_number[1])
+* print(type(SN))
+* SN_S = two_digit_number[1]
+* print(type(SN_S))
 
-Total = int(FN_S) + int(SN_S) **
-print("Your Total is "+ str(Total)) **
+* Total = int(FN_S) + int(SN_S) 
+* print("Your Total is "+ str(Total)) 
 
 **Result:**
 ***
