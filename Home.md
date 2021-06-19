@@ -29,7 +29,7 @@ Ex: num =len(input("What is your name? "))
 ***
 
 
-**Project 1:**
+**Code Exercise 1:**
 ***
 
 two_digit_number = input("Type a two digit number: ")
