@@ -14,7 +14,7 @@ Any number with a decimal is called a Float number
 Has only 2 possible value- "**T**rue" or "**F**alse"
 
 Type() - Tells you what type of data type is entered
-Typecasting - Converts integer into a string
+**Typecasting** - Converts integer into a string
 Ex: num =len(input("What is your name? ")) 
     num_char = str(num)
     print ("You name has" +num_char+ "characters")
