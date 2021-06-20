@@ -13,7 +13,7 @@ Any number with a decimal is called a Float number
 # Boolean-
 Has only 2 possible value- "**T**rue" or "**F**alse"
 
-Type() - Tells you what type of data type is entered
+Type() - Tells you what type of data type is entered.
 **Typecasting** - Converts integer into a string
 Ex: num =len(input("What is your name? ")) 
     num_char = str(num)
