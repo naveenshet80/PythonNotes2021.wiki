@@ -6,6 +6,7 @@ Mathematical Operators
 * / sign is used for division. Note the output is a floating number (6/3)
 * ** sign is used for exponents (2**2)
 * // Flow division is used for getting integer number
+* value **+=1** (If you have to manipulate a value based on previous value you use this operator. You can use it for addition, subtraction, multiplication and division operators)
 
 PEMDAS - It is an order of priority
 P = Parentheses "()"
@@ -52,3 +53,18 @@ weight = input("enter your weight in kg: ")
 * enter your weight in kg: 90
 * Your BMI score is 27.
 * Your are Overweight
+
+
+***
+
+**F strings**
+
+***
+It is used when you want to print all the data types at once(instead of converting it into string).
+The format is f"string{variable}
+example:
+Height =1.8934
+Weight = 90
+BMI = Overweight
+print(f"Your height is{Height}, Your weight is {Weight} and based on your BMI score, you are {BMI}")
+Output: Your height is  1.8034, Your weight is 90 and based on your BMI score, you are Overweight
