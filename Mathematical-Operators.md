@@ -17,6 +17,7 @@ S = Subtraction "-"
 ***
 
 ## Code Exercise 2:
+https://www.calculator.net/bmi-calculator.html
 
 ***
 
