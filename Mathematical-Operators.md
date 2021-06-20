@@ -5,7 +5,7 @@ Mathematical Operators
 * * sign is used for multiplication (6*3)
 * / sign is used for division. Note the output is a floating number (6/3)
 * ** sign is used for exponents (2**2)
-* // Flow division
+* // Flow division is used for getting integer number
 
 PEMDAS - It is an order of priority
 P = Parentheses "()"
