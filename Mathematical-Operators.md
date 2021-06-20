@@ -68,3 +68,40 @@ Weight = 90
 BMI = Overweight
 print(f"Your height is{Height}, Your weight is {Weight} and based on your BMI score, you are {BMI}")
 Output: Your height is  1.8034, Your weight is 90 and based on your BMI score, you are Overweight
+
+
+
+***
+Code Exercise 3:
+
+***
+* # 🚨 Don't change the code below 👇
+* age = input("What is your current age?")
+* # 🚨 Don't change the code above 👆
+
+* #Write your code below this line 👇
+
+* # Number of days in a Year is 365
+* #Number of Weeks in a Year is 52
+* #Number of months in a Year is 12
+
+* days = 365
+* weeks = 52
+* months = 12
+* maxyearstolive = 90
+* remainingyears = maxyearstolive - int(age)
+* #print(remainingyears)
+
+* rem_d2liv = remainingyears*days
+* rem_w2liv = remainingyears*weeks
+* rem_m2liv = remainingyears*months
+
+* print(f"You have {remainingyears} years to live,  {rem_d2liv} days to live,  {rem_w2liv} weeks to live,  {rem_m2liv} months to live till max of 90 years" )
+
+***
+
+**Result:**
+* What is your current age?41
+* You have 49 years to live,  17885 days to live,  2548 weeks to live,  588 months to live till max of 90 years
+
+***
