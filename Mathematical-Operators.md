@@ -105,3 +105,48 @@ Code Exercise 3:
 * You have 49 years to live,  17885 days to live,  2548 weeks to live,  588 months to live till max of 90 years
 
 ***
+Code Excercise 3:
+
+***
+* #If the bill was 50.00, split between 5 people, with 12% tip. 
+* #Each person should pay (150.00 / 5) * 1.12 = 33.6
+* #Format the result to 2 decimal places = 33.60
+* #Tip: There are 2 ways to round a number. You might have to do some Googling to solve this.💪
+* #HINT 1: https://www.google.com/search?q=how+to+round+number+to+2+decimal+places+python&oq=how+to+round+number+to+2+decimal
+* #HINT 2: https://www.kite.com/python/answers/how-to-limit-a-float-to-two-decimal-places-in-python
+* print("Welcome to Tip Calculator")
+* bill = float(input("Your total bill amount is ? $ "))
+* tip = int(input("How much do you want to tip 10, 12, 15 ? "))
+* people = int(input("How many people do you want this bill split into?"))
+
+* totaltip = float(tip/100 +1)
+
+* Fbill = bill * totaltip
+
+* Split = float(Fbill) / people
+
+* print(f"Your bill amount is ${bill}, you added a tip of {tip} percent, your total bill amount is ${Fbill:.2f},  you will be spliting the bill between {people}  people, you final bill to pay ${Split:.2f}")
+
+
+***
+Result:
+
+***
+#If the bill was $150.00, split between 5 people, with 12% tip. 
+#Each person should pay (150.00 / 5) * 1.12 = 33.6
+#Format the result to 2 decimal places = 33.60
+#Tip: There are 2 ways to round a number. You might have to do some Googling to solve this.💪
+#HINT 1: https://www.google.com/search?q=how+to+round+number+to+2+decimal+places+python&oq=how+to+round+number+to+2+decimal
+#HINT 2: https://www.kite.com/python/answers/how-to-limit-a-float-to-two-decimal-places-in-python
+print("Welcome to Tip Calculator")
+bill = float(input("Your total bill amount is ? $ "))
+tip = int(input("How much do you want to tip 10, 12, 15 ? "))
+people = int(input("How many people do you want this bill split into?"))
+
+totaltip = float(tip/100 +1)
+
+Fbill = bill * totaltip
+
+Split = float(Fbill) / people
+
+print(f"Your bill amount is ${bill}, you added a tip of {tip} percent, your total bill amount is ${Fbill:.2f},  you will be spliting the bill between {people}  people, you final bill to pay ${Split:.2f}")
