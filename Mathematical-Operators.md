@@ -1,10 +1,11 @@
 Mathematical Operators
 
-+ sign is used either to concatenate string or used for adding two integers (6+3)
-- sign is used to subtract two integers (6-3)
-* sign is used for multiplication (6*3)
-/ sign is used for division. Note the output is a floating number (6/3)
-** sign is used for exponents (2**2)
+* + sign is used either to concatenate string or used for adding two integers (6+3)
+* - sign is used to subtract two integers (6-3)
+* * sign is used for multiplication (6*3)
+* / sign is used for division. Note the output is a floating number (6/3)
+* ** sign is used for exponents (2**2)
+* // Flow division
 
 PEMDAS - It is an order of priority
 P = Parentheses "()"
