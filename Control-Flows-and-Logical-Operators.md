@@ -223,7 +223,7 @@ shruthi
 Your score is 53.
 
 ***
-## Code Exercise 9:
+## Code Exercise 9: https://ascii.co.uk/art
 
 ***
 print('''
