@@ -146,4 +146,10 @@ You choose to go with extra cheese
 Your final bill is $29
 
 ***
+## Logical Operators:
+
+***
+AND Operators (Both A and B needs to be True else False)
+OR Operators (A or B needs to be True. If both A and B are not true then the statement will be False)
+NOT Operators ( Reverse the statement. A= 12 A>15 output= True)
 
