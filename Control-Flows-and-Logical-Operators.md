@@ -153,3 +153,76 @@ AND Operators (Both A and B needs to be True else False)
 OR Operators (A or B needs to be True. If both A and B are not true then the statement will be False)
 NOT Operators ( Reverse the statement. A= 12 A>15 output= True)
 
+***
+## Code Exercise 8:
+
+***
+* # 🚨 Don't change the code below 👇
+* print("Welcome to the Love Calculator!")
+* name1 = input("What is your name? \n")
+* name2 = input("What is their name? \n")
+* # 🚨 Don't change the code above 👆
+
+* #Write your code below this line 👇
+
+* lower_name1 = name1.lower()
+* print(lower_name1)
+* lower_name2 = name2.lower()
+* print(lower_name2)
+* concate_true = lower_name1+lower_name2
+* t = int(concate_true.count("t"))
+* r = int(concate_true.count("r"))
+* u = int(concate_true.count("u"))
+* e = int(concate_true.count("e"))
+* count_true = (t + r + u + e)
+* print(str(count_true))
+* concate_love = lower_name1+lower_name2
+* l = int(concate_love.count("l"))
+* o = int(concate_love.count("o"))
+* v = int(concate_love.count("v"))
+* e = int(concate_love.count("e"))
+* count_love = (l + o + v + e)
+* print(str(count_love))
+
+* combine = (str(count_true) + str(count_love))
+* #print(type(combine))
+
+* combine_val= int(combine)
+* #print(type(combine_val))
+
+* #For Love Scores **less than 10** or **greater than 90**, the message should be:
+* #`"Your score is **x**, you go together like coke and mentos."` 
+
+* #For Love Scores **between 40** and **50**, the message should be:
+* #`"Your score is **y**, you are alright together."`
+
+* #Otherwise, the message will just be their score. e.g.:
+
+* #`"Your score is **z**."`
+
+* if combine_val <10 or combine_val > 90:
+*   print(f"Your score is {combine}, you go together like coke and mentos.")
+* elif combine_val >40 and combine_val <50:
+*   print(f"Your score is {combine}, you are alright together.")
+* else:
+*   print(f"Your score is {combine}.")
+
+***
+**Result**
+
+***
+Welcome to the Love Calculator!
+What is your name? 
+naveen
+What is their name? 
+shruthi
+naveen
+shruthi
+5
+3
+Your score is 53.
+
+***
+
+
+
