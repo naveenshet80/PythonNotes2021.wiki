@@ -223,6 +223,78 @@ shruthi
 Your score is 53.
 
 ***
+## Code Exercise 9:
 
+***
+print('''
+
+             ..ed$$$$$$$$$$$$$be      *F..
+       ^   z$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$.
+         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$*e.
+        4$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$be$$$$$$c
+        4$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$L
+        ^$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+         ^*$$$$$$$$$$$$$$$$$$$$$$$$$$$F^*$$$$$$$$$%
+           ^"$$$$$$$$$$$$$$$$$$$$$$$$$    "**$P*"  Gilo94'
+             4$$$F"3$$$$       4$$$$
+             d$$$$ 4$$$$       4$$$$                 Hippo
+                                                     ^^^^^
+''')
+* print("Welcome to Treasure Island.")
+* print("Your mission is to find the treasure.") 
+
+* #https://www.draw.io/?*lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Treasure%20Island%20Conditional.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1oDe4ehjWZipYRsVfeAx2HyB7LCQ8_Fvi%26export%3Ddownload
+* decision1 =input("Which way do you want to go? Left or Right? ")
+* decision1a = decision1.lower()
+* if decision1a =="left":
+*   print("You survived!!. Choose your next steps carefully")
+*   decision2=input(" You are at the river front. Do you wish to swin or wait for the boat ? ")
+*   decision2a = decision2.lower()
+*   if decision2a =="wait":
+*     print("Congratulations, you survived. Choose next option to continue playing")
+*     decision3 = input("Please choose your Box? Red, Yellow, Blue ? ")
+*     decision3a = decision3.lower()
+*     if decision3a =="red":
+*       print("You Choose 'RED'. Great Choice. You Won!!!")
+*     elif decision3a =="blue":
+*       print("Oh No!. You chose 'BLUE'. You lost the game :(")
+*     else:
+*       print("You choose wrong color. You lost. Game Over :(")
+
+*   else:
+*     print("You choose to swim in a crocodile infested water. You lost. Better luck nect time")
+* else:
+*   print("You choose a wrong direction. Your game ends here. Good luck for the next game")
+
+***
+**Result**
+
+***
+
+
+             ..ed$$$$$$$$$$$$$be      *F..
+       ^   z$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+          $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$.
+         $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$*e.
+        4$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$be$$$$$$c
+        4$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$L
+        ^$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+         ^*$$$$$$$$$$$$$$$$$$$$$$$$$$$F^*$$$$$$$$$%
+           ^"$$$$$$$$$$$$$$$$$$$$$$$$$    "**$P*"  Gilo94'
+             4$$$F"3$$$$       4$$$$
+             d$$$$ 4$$$$       4$$$$                 Hippo
+                                                     ^^^^^
+
+Welcome to Treasure Island.
+Your mission is to find the treasure.
+Which way do you want to go? Left or Right? left
+You survived!!. Choose your next steps carefully
+ You are at the river front. Do you wish to swin or wait for the boat ? wait
+Congratulations, you survived. Choose next option to continue playing
+Please choose your Box? Red, Yellow, Blue ? Red
+You Choose 'RED'. Great Choice. You Won!!!
+
+***
 
 
